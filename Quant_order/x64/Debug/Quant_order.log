@@ -1,0 +1,7 @@
+﻿  OrderEngine.cpp
+C:\Users\sachi\source\repos\Quant_order\Quant_order\OrderEngine.cpp(56,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sachi\source\repos\Quant_order\Quant_order\OrderEngine.cpp(60,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\sachi\source\repos\Quant_order\Quant_order\OrderEngine.cpp(101,24): warning C4244: 'initializing': conversion from 'uint64_t' to 'int', possible loss of data
+  Quant_order.vcxproj -> C:\Users\sachi\source\repos\Quant_order\x64\Debug\Quant_order.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
